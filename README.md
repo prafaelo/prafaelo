@@ -1,52 +1,14 @@
-<!--
-Hi there,
- >
- > Welcome! Enjoy my markdown / html code.
- > If you like my work, consider sponsoring me at git.io/pablo, it's only $ 1 / month!
- >
-Cheers,
--->
+### Hi, I'm Pablo 👋 🧉
 
-<h4 align="center">
- <a href="https://git.io/pablo">
-  :mate:git.io/pablo
- </a>
-</h4>
+Software engineer in Vancouver, BC. I spent more than ten years at [TOTVS](https://github.com/totvs),
+mostly writing Java, and these days I contribute to the open-source Java tools I use every day.
 
-#
-Hi there 👋
+#### Upstream contributions
 
-I am a software engineer with an interest in cyber security.
-# 
+- **Eclipse JDT** — [eclipse-jdt/eclipse.jdt.core#5657](https://github.com/eclipse-jdt/eclipse.jdt.core/pull/5657) (merged):
+  the parser and the formatter no longer drop slashes from Markdown doc comments (`///`)
+  ([#5656](https://github.com/eclipse-jdt/eclipse.jdt.core/issues/5656))
 
-<h1 align="center">
- 📊 GitHub Stats
-</h1>
+#### What I work with
 
-<h4 align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prafaelo&hide_title=true&theme=dark&show_icons=true&hide=prs,contribs&include_all_commits=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-
-</h4>
-
-<h4 align="center">
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prafaelo&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
-
-</h4>
-
-#
-
-<h4 align="right">
- Cheers!
-</h4>
-
-#
-
-<h4 align="center">
- <a href="https://git.io/pablo">
-  :mate:git.io/pablo
- </a>
-</h4>
-
-<!-- Se ya! ... -->
+Java and the JVM · Eclipse JDT · build tooling
