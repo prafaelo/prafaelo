@@ -10,7 +10,3 @@ mostly writing Java, and these days I contribute to the open-source Java tools I
   ([#5656](https://github.com/eclipse-jdt/eclipse.jdt.core/issues/5656))
 - **Nu Html Checker** — [validator/validator#2176](https://github.com/validator/validator/pull/2176) (open):
   logs through SLF4J, and replaces log4j with reload4j
-
-#### What I work with
-
-Java and the JVM · Eclipse JDT · build tooling
